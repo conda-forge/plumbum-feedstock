@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.10.0"
+  version: 2.0.2
 
 package:
   name: plumbum
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/plumbum/plumbum-${{ version }}.tar.gz
-  sha256: f8cbf0ecec0b73ff4e349398b65112a9e3f9300e7dc019001217dcc148d5c97c
+  sha256: 233751d7819c9e6743ec1c2405927eb4fa52a284c7b894bd10e28106a9309a92
 
 build:
   number: 0
@@ -24,10 +24,7 @@ requirements:
     - hatch-vcs
   run:
     - python >=${{ python_min }}
-    - pywin32-on-windows
-    - paramiko
-    - importlib_resources
-
+    - typing_extensions
 tests:
   - python:
       imports:
